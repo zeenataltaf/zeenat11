@@ -3,7 +3,7 @@ import Link from "next/link"
 
 export default function HomePage() {
   return (
-    <main className="min-h-screen flex items-center justify-center bg-gradient-to-br from-sky-100 to-indigo-200 dark:from-slate-900 dark:to-slate-800 p-6">
+    <main className="min-h-screen flex items-center justify-center bg-linear-to-br from-sky-100 to-indigo-200 dark:from-slate-900 dark:to-slate-800 p-6">
       <figure className="max-w-3xl bg-white dark:bg-slate-900 rounded-2xl shadow-xl overflow-hidden md:flex">
         
         {/* Image Section */}
